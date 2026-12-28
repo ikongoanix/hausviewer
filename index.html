@@ -119,6 +119,9 @@ async function laden(daten) {
 
   modell.traverse(o => {
     if (!o.isMesh) return;
+    o.material.metalness = 0;            // nicht metallisch darstellen
+    o.material.roughness = 0.8;          // matte Oberfläche
+    o.material.side = THREE.DoubleSide;  // auch Rückseiten zeigen
     o.userData.original = o.material;
     const m = o.material.clone();
     m.emissive?.set(0xff8800);

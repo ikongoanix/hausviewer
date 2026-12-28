@@ -1,4 +1,4 @@
-const CACHE = 'hausviewer-v1';
+const CACHE = 'hausviewer-v2';
 const CDN = 'https://cdn.jsdelivr.net/npm/three@0.160.0/';
 const DATEIEN = [
   './', 'index.html', 'manifest.webmanifest',
