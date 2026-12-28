@@ -1,0 +1,8 @@
+{
+  "name": "Hausviewer",
+  "short_name": "Haus",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e8edf2",
+  "theme_color": "#263442"
+}
